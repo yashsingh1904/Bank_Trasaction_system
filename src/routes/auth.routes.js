@@ -9,4 +9,9 @@ router.post("/register",authController.userRegisterController)
 
 
 
+/*POST-> route:  /api/auth/login */ 
+router.post("/login",authController.userLoginController)
+
+
+
 module.exports=router;
